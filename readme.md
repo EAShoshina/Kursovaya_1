@@ -17,11 +17,10 @@
 
 ```bash
 pip install pandas numpy matplotlib
-
-2. Убедитесь, что исходный файл autokz2019.csv лежит в корне проекта.
-
-Запустите скрипты по порядку:
+```
+2. Запустите скрипты по порядку:
 ```bash
 python clean.py
 python eda.py
 python visualize.py
+```
